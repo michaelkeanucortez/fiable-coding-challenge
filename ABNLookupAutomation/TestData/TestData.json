@@ -1,0 +1,56 @@
+{
+  "ValidABNs": {
+    "53004085616": "Microsoft Pty Ltd",
+    "13007540047": "Commonwealth Bank of Australia",
+    "87004473471": "Woolworths Group Limited",
+    "33051775556": "Telstra Corporation Limited",
+    "16001329657": "BHP Group Limited",
+    "11000014759": "ANZ Bank",
+    "73004141036": "Westpac Banking Corporation",
+    "16009661901": "Qantas Airways Limited"
+  },
+  "InvalidABNs": [
+    "123456789",
+    "12345678901234",
+    "12ABC5678901",
+    "00000000000",
+    "99999999999"
+  ],
+  "ValidBusinessNames": [
+    "Microsoft",
+    "Commonwealth Bank",
+    "Woolworths",
+    "Telstra",
+    "BHP",
+    "Qantas",
+    "ANZ Bank",
+    "Westpac",
+    "NAB",
+    "CSL Limited"
+  ],
+  "InvalidBusinessNames": [
+    "xyz123invalidcompany456",
+    "nonexistentbusinessname2024",
+    "invalidcompany999",
+    "zzznotarealcompany",
+    "fakebusiness123456"
+  ],
+  "BoundaryTestCases": {
+    "VeryLongBusinessName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "SingleCharacter": "A",
+    "SpecialCharacters": "Test@#$%^&*()_+Business",
+    "NumbersOnly": "123456789",
+    "MixedCase": "TeSt BuSiNeSs NaMe",
+    "WithSpaces": "   Test Business   ",
+    "WithTabs": "\tTest\tBusiness\t"
+  },
+  "TestConfiguration": {
+    "MaxRetryAttempts": 3,
+    "DefaultWaitTime": 30,
+    "SlowNetworkDelay": 2000,
+    "MobileViewportWidth": 375,
+    "MobileViewportHeight": 667,
+    "DesktopViewportWidth": 1920,
+    "DesktopViewportHeight": 1080
+  }
+}

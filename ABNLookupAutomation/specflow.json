@@ -1,0 +1,18 @@
+{
+  "specFlow": {
+    "language": {
+      "feature": "en"
+    },
+    "bindingCulture": {
+      "name": "en-US"
+    },
+    "runtime": {
+      "dependencies": [
+        {
+          "type": "registration",
+          "implementation": "ABNLookupAutomation.Hooks.TestHooks"
+        }
+      ]
+    }
+  }
+}
